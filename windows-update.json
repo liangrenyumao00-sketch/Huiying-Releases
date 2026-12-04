@@ -1,6 +1,15 @@
 {
   "releases": [
     {
+      "version": "1.3.63",
+      "title": "修复 Krita 茶绘图形提交中断",
+      "date": "2026-12-04",
+      "highlights": [],
+      "fixes": [
+        "修复部分精细色块在转换到游戏坐标后顶点重合或轮廓自交，导致整批图形被拒的问题。"
+      ]
+    },
+    {
       "version": "1.3.62",
       "title": "补齐桌面画布工具，更新迁至 GitHub",
       "date": "2026-12-04",
@@ -655,10 +664,10 @@
     }
   ],
   "installer": {
-    "version": "1.3.62",
-    "url": "https://github.com/liangrenyumao00-sketch/Huiying-Releases/releases/download/windows-v1.3.62/Nihuawocai-Setup-1.3.62-x64.exe",
-    "filename": "Nihuawocai-Setup-1.3.62-x64.exe",
-    "size": 685718338,
-    "sha256": "637e5b48cf71cb50a417160acbf30e35d2d7e7bd8f4a503815e4859ff81bddaf"
+    "version": "1.3.63",
+    "url": "https://github.com/liangrenyumao00-sketch/Huiying-Releases/releases/download/windows-v1.3.63/Nihuawocai-Setup-1.3.63-x64.exe",
+    "filename": "Nihuawocai-Setup-1.3.63-x64.exe",
+    "size": 685727967,
+    "sha256": "6d16f5a3b85ceacd7e9d6a4cc269a01b79cab3c9cecae910152c1535c13dc70d"
   }
 }
