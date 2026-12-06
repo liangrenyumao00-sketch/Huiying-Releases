@@ -1,6 +1,17 @@
 {
   "releases": [
     {
+      "version": "1.3.67",
+      "title": "修复活动皮肤装备，更新桌面操作提示",
+      "date": "2026-12-06",
+      "highlights": [
+        "便携版和安装版均内置游戏插件 1.24.53，可在游戏的皮肤选择中使用游戏已有素材的活动、任务、等级奖励和下架皮肤。"
+      ],
+      "fixes": [
+        "「设置 → 游戏与插件 → 解锁皮肤」会提示如何在游戏里使用装扮。未获得的皮肤仅本机可见，已拥有的皮肤通过新版插件沿用游戏的联机装备流程。"
+      ]
+    },
+    {
       "version": "1.3.66",
       "title": "自动检查程序和插件更新，改善设置与游戏操作",
       "date": "2026-12-06",
@@ -705,10 +716,10 @@
     }
   ],
   "installer": {
-    "version": "1.3.66",
-    "url": "https://github.com/liangrenyumao00-sketch/Huiying-Releases/releases/download/windows-v1.3.66/Nihuawocai-Setup-1.3.66-x64.exe",
-    "filename": "Nihuawocai-Setup-1.3.66-x64.exe",
-    "size": 686122351,
-    "sha256": "f5a99b049a95c3037834e731d9e2c68a466be61045040e610b1ff3604030a38b"
+    "version": "1.3.67",
+    "url": "https://github.com/liangrenyumao00-sketch/Huiying-Releases/releases/download/windows-v1.3.67/Nihuawocai-Setup-1.3.67-x64.exe",
+    "filename": "Nihuawocai-Setup-1.3.67-x64.exe",
+    "size": 686061336,
+    "sha256": "a8cb7fc50405819e643dce9f181920154519db6f55ca5338b0fbc869c8f7200b"
   }
 }
