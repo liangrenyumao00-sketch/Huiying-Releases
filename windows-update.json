@@ -1,6 +1,19 @@
 {
   "releases": [
     {
+      "version": "1.3.68",
+      "title": "新增图片色卡，改进游戏内绘画快捷操作",
+      "date": "2026-12-08",
+      "highlights": [
+        "在桌面设置的「收藏色组」可从图片提色，并导入或导出 Procreate、GIMP／Krita 和绘影色卡。游戏中可从快捷面板的「颜色 → 新建色卡」用本地图片、当前参考图或作品图层提色。",
+        "随包游戏插件更新至 1.25.47。快捷面板可按类别切换，工具轮盘的八个方向可自定义。「上一个颜色」可在最近两个可用颜色之间切换。",
+        "用套索选中笔迹后可点「复制圈内线段」，粘贴后可移动或继续修画。"
+      ],
+      "fixes": [
+        "减少液化工具快速扫过密集笔迹时的停顿。"
+      ]
+    },
+    {
       "version": "1.3.67",
       "title": "修复活动皮肤装备，更新桌面操作提示",
       "date": "2026-12-06",
@@ -716,10 +729,10 @@
     }
   ],
   "installer": {
-    "version": "1.3.67",
-    "url": "https://github.com/liangrenyumao00-sketch/Huiying-Releases/releases/download/windows-v1.3.67/Nihuawocai-Setup-1.3.67-x64.exe",
-    "filename": "Nihuawocai-Setup-1.3.67-x64.exe",
-    "size": 686061336,
-    "sha256": "a8cb7fc50405819e643dce9f181920154519db6f55ca5338b0fbc869c8f7200b"
+    "version": "1.3.68",
+    "url": "https://github.com/liangrenyumao00-sketch/Huiying-Releases/releases/download/windows-v1.3.68/Nihuawocai-Setup-1.3.68-x64.exe",
+    "filename": "Nihuawocai-Setup-1.3.68-x64.exe",
+    "size": 686414245,
+    "sha256": "570f8eef4d147ea3f69f9da7d24bffc6d4c7568cec78bb7f555128ac6c89313d"
   }
 }
