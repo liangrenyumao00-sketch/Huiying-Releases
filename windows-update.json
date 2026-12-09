@@ -1,6 +1,15 @@
 {
   "releases": [
     {
+      "version": "1.3.71",
+      "title": "在游戏内管理画册，优化 Krita 茶绘转绘",
+      "date": "2026-12-09",
+      "highlights": [
+        "随包游戏插件更新至 1.25.65。游戏内按 Home 打开「游戏与联机 → 画册」，可新建、编辑和发布画册。列表直接显示封面，作品横排展示，可拖动排序。",
+        "Krita 转绘到茶绘时会合并符合条件的相邻同色区域，减少发送到房间的图形数量。"
+      ]
+    },
+    {
       "version": "1.3.70",
       "title": "在桌面助手查看和管理游戏画册",
       "date": "2026-12-09",
@@ -411,7 +420,7 @@
       "date": "2026-12-01",
       "highlights": [
         "精选和其他图库、社区作品默认可用于再创作。",
-        "发布作品时无需设置再创作权限，个别作品由管理员在后台调整。"
+        "发布作品时无需设置再创作权限。"
       ]
     },
     {
@@ -702,8 +711,7 @@
       "title": "图库排序与管理",
       "date": "2026-11-30",
       "highlights": [
-        "图库热门排序根据大家的点赞和收藏更新，热门作品会显示标记。",
-        "管理员可在图库中隐藏或恢复作品。"
+        "图库热门排序根据大家的点赞和收藏更新，热门作品会显示标记。"
       ]
     },
     {
@@ -750,10 +758,10 @@
     }
   ],
   "installer": {
-    "version": "1.3.70",
-    "url": "https://github.com/liangrenyumao00-sketch/Huiying-Releases/releases/download/windows-v1.3.70/Nihuawocai-Setup-1.3.70-x64.exe",
-    "filename": "Nihuawocai-Setup-1.3.70-x64.exe",
-    "size": 686558938,
-    "sha256": "5658d70c8364899a95e22b53ba0cb361f7b7286896d0146f79f00cc3193c384f"
+    "version": "1.3.71",
+    "url": "https://github.com/liangrenyumao00-sketch/Huiying-Releases/releases/download/windows-v1.3.71/Nihuawocai-Setup-1.3.71-x64.exe",
+    "filename": "Nihuawocai-Setup-1.3.71-x64.exe",
+    "size": 686455582,
+    "sha256": "d8e335ad793395b9fba7d55ff9b9c784e692834dd7e9a9d3c16a99aea62a7181"
   }
 }
