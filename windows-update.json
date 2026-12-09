@@ -1,6 +1,15 @@
 {
   "releases": [
     {
+      "version": "1.3.70",
+      "title": "在桌面助手查看和管理游戏画册",
+      "date": "2026-12-09",
+      "highlights": [
+        "侧栏「画册」显示游戏画册封面和作品缩略图，点作品可以放大。游戏退出后仍可浏览已保存的预览。",
+        "随包游戏插件更新至 1.25.62。游戏在后台登录时，可在桌面发起发布、更新、取消发布和草稿移除。"
+      ]
+    },
+    {
       "version": "1.3.69",
       "title": "修复 Krita 贴边填色，更新随包游戏插件",
       "date": "2026-12-09",
@@ -741,10 +750,10 @@
     }
   ],
   "installer": {
-    "version": "1.3.69",
-    "url": "https://github.com/liangrenyumao00-sketch/Huiying-Releases/releases/download/windows-v1.3.69/Nihuawocai-Setup-1.3.69-x64.exe",
-    "filename": "Nihuawocai-Setup-1.3.69-x64.exe",
-    "size": 686419742,
-    "sha256": "dc3ae0eeda95027db875da842e2d65e78afa1aef1d8f7e45b76474c8e33db0db"
+    "version": "1.3.70",
+    "url": "https://github.com/liangrenyumao00-sketch/Huiying-Releases/releases/download/windows-v1.3.70/Nihuawocai-Setup-1.3.70-x64.exe",
+    "filename": "Nihuawocai-Setup-1.3.70-x64.exe",
+    "size": 686558938,
+    "sha256": "5658d70c8364899a95e22b53ba0cb361f7b7286896d0146f79f00cc3193c384f"
   }
 }
