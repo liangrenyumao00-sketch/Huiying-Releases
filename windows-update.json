@@ -1,6 +1,18 @@
 {
   "releases": [
     {
+      "version": "1.3.69",
+      "title": "修复 Krita 贴边填色，更新随包游戏插件",
+      "date": "2026-12-09",
+      "highlights": [
+        "随包游戏插件更新至 1.25.60。按 Home 打开的绘影菜单会高亮当前分类和子页。画布快捷面板把分类和常用操作排在同一行，窄窗口可从「⋯」打开其余分类。"
+      ],
+      "fixes": [
+        "修复 Krita 转绘中贴着画纸边缘的填色笔画有时无法通过校验的问题。",
+        "游戏画布工具浮标的「返回画笔」保留原位置和尺寸，使用浅蓝底和蓝字标出。"
+      ]
+    },
+    {
       "version": "1.3.68",
       "title": "新增图片色卡，改进游戏内绘画快捷操作",
       "date": "2026-12-08",
@@ -729,10 +741,10 @@
     }
   ],
   "installer": {
-    "version": "1.3.68",
-    "url": "https://github.com/liangrenyumao00-sketch/Huiying-Releases/releases/download/windows-v1.3.68/Nihuawocai-Setup-1.3.68-x64.exe",
-    "filename": "Nihuawocai-Setup-1.3.68-x64.exe",
-    "size": 686414245,
-    "sha256": "570f8eef4d147ea3f69f9da7d24bffc6d4c7568cec78bb7f555128ac6c89313d"
+    "version": "1.3.69",
+    "url": "https://github.com/liangrenyumao00-sketch/Huiying-Releases/releases/download/windows-v1.3.69/Nihuawocai-Setup-1.3.69-x64.exe",
+    "filename": "Nihuawocai-Setup-1.3.69-x64.exe",
+    "size": 686419742,
+    "sha256": "dc3ae0eeda95027db875da842e2d65e78afa1aef1d8f7e45b76474c8e33db0db"
   }
 }
