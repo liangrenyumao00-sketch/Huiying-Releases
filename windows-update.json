@@ -1,6 +1,20 @@
 {
   "releases": [
     {
+      "version": "1.3.72",
+      "title": "适配新版游戏，完善参考图与配置保存",
+      "date": "2026-12-10",
+      "highlights": [
+        "随包游戏插件更新至 1.25.78，适配《你画我猜》2.1049，恢复 Home 菜单、普通彩色正式局的三层切换，以及支持画布上的逐点笔压。",
+        "在桌面「设置 → 画布工具 → 当前画布」载入参考图后，可直接开启「显示画布参考图」。首次贴图的不透明度可在「设置 → 游戏画面」提前设置。",
+        "可在桌面「设置 → 画布工具 → 快捷键」查阅固定按键与手势，在「设置 → 游戏画面 → 画布视图」选择经典笔形或圆形笔尖。"
+      ],
+      "fixes": [
+        "修复导入配置或恢复默认设置后，旧的转绘参数覆盖已载入参数的问题。导出 Krita 预设时会保护正在使用的配置文件。",
+        "修复保存启动屏幕或游戏目录时覆盖其他设置的问题。部分旧手绘恢复点损坏时，仍可打开其余可用记录。"
+      ]
+    },
+    {
       "version": "1.3.71",
       "title": "在游戏内管理画册，优化 Krita 茶绘转绘",
       "date": "2026-12-09",
@@ -420,7 +434,7 @@
       "date": "2026-12-01",
       "highlights": [
         "精选和其他图库、社区作品默认可用于再创作。",
-        "发布作品时无需设置再创作权限。"
+        "发布作品时无需设置再创作权限，个别作品由管理员在后台调整。"
       ]
     },
     {
@@ -711,7 +725,8 @@
       "title": "图库排序与管理",
       "date": "2026-11-30",
       "highlights": [
-        "图库热门排序根据大家的点赞和收藏更新，热门作品会显示标记。"
+        "图库热门排序根据大家的点赞和收藏更新，热门作品会显示标记。",
+        "管理员可在图库中隐藏或恢复作品。"
       ]
     },
     {
@@ -758,10 +773,10 @@
     }
   ],
   "installer": {
-    "version": "1.3.71",
-    "url": "https://github.com/liangrenyumao00-sketch/Huiying-Releases/releases/download/windows-v1.3.71/Nihuawocai-Setup-1.3.71-x64.exe",
-    "filename": "Nihuawocai-Setup-1.3.71-x64.exe",
-    "size": 686455582,
-    "sha256": "d8e335ad793395b9fba7d55ff9b9c784e692834dd7e9a9d3c16a99aea62a7181"
+    "version": "1.3.72",
+    "url": "https://github.com/liangrenyumao00-sketch/Huiying-Releases/releases/download/windows-v1.3.72/Nihuawocai-Setup-1.3.72-x64.exe",
+    "filename": "Nihuawocai-Setup-1.3.72-x64.exe",
+    "size": 686478211,
+    "sha256": "1abd4c8817df038761e79a4b0689614a02be96bc08f7bbae0c1c540d791f44a4"
   }
 }
