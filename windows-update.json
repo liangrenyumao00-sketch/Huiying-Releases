@@ -1,6 +1,18 @@
 {
   "releases": [
     {
+      "version": "1.3.75",
+      "title": "改善茶绘细节和暗部渐变",
+      "date": "2026-12-11",
+      "highlights": [
+        "「转绘参数 → 茶绘排笔」可选「自动精简」或「完整细节」。自动精简会按落画尺寸调整图形数量，完整细节适合保留原稿里的细线、反光和小字。"
+      ],
+      "fixes": [
+        "改善 Krita 和绘影 Ink 自动转绘时的渐变过渡，减轻平缓光影中的长色带。",
+        "随包插件更新至 1.26.8。游戏内「矩形渐变」和「区域渐变」绘制宽幅暗部时，亮度过渡更细。"
+      ]
+    },
+    {
       "version": "1.3.74",
       "title": "改善 Krita 茶绘转绘，修复房间上锁时误停画",
       "date": "2026-12-11",
@@ -800,10 +812,10 @@
     }
   ],
   "installer": {
-    "version": "1.3.74",
-    "url": "https://github.com/liangrenyumao00-sketch/Huiying-Releases/releases/download/windows-v1.3.74/Nihuawocai-Setup-1.3.74-x64.exe",
-    "filename": "Nihuawocai-Setup-1.3.74-x64.exe",
-    "size": 687136287,
-    "sha256": "f181999603d3a4d444ad3aafbf2923fd3bad92fe927ee064abf48906357b044d"
+    "version": "1.3.75",
+    "url": "https://github.com/liangrenyumao00-sketch/Huiying-Releases/releases/download/windows-v1.3.75/Nihuawocai-Setup-1.3.75-x64.exe",
+    "filename": "Nihuawocai-Setup-1.3.75-x64.exe",
+    "size": 688351263,
+    "sha256": "54c62898213dc1f9b6b53534263dbf36aca26ccbf26ec8749b4b63900284a061"
   }
 }
