@@ -1,6 +1,17 @@
 {
   "releases": [
     {
+      "version": "1.3.76",
+      "title": "随包插件更新至 1.27.1",
+      "date": "2026-12-11",
+      "highlights": [
+        "随包游戏插件更新至 1.27.1，安装或修复插件时使用这个版本。"
+      ],
+      "fixes": [
+        "更新记录里的说明更精简，只保留能用到的变化。"
+      ]
+    },
+    {
       "version": "1.3.75",
       "title": "改善茶绘细节和暗部渐变",
       "date": "2026-12-11",
@@ -473,7 +484,7 @@
       "date": "2026-12-01",
       "highlights": [
         "精选和其他图库、社区作品默认可用于再创作。",
-        "发布作品时无需设置再创作权限，个别作品由管理员在后台调整。"
+        "发布作品时无需设置再创作权限，个别作品可之后单独调整。"
       ]
     },
     {
@@ -761,11 +772,10 @@
     },
     {
       "version": "1.2.1",
-      "title": "图库排序与管理",
+      "title": "图库热门排序",
       "date": "2026-11-30",
       "highlights": [
-        "图库热门排序根据大家的点赞和收藏更新，热门作品会显示标记。",
-        "管理员可在图库中隐藏或恢复作品。"
+        "图库热门排序根据大家的点赞和收藏更新，热门作品会显示标记。"
       ]
     },
     {
@@ -812,10 +822,10 @@
     }
   ],
   "installer": {
-    "version": "1.3.75",
-    "url": "https://github.com/liangrenyumao00-sketch/Huiying-Releases/releases/download/windows-v1.3.75/Nihuawocai-Setup-1.3.75-x64.exe",
-    "filename": "Nihuawocai-Setup-1.3.75-x64.exe",
-    "size": 688351263,
-    "sha256": "54c62898213dc1f9b6b53534263dbf36aca26ccbf26ec8749b4b63900284a061"
+    "version": "1.3.76",
+    "url": "https://github.com/liangrenyumao00-sketch/Huiying-Releases/releases/download/windows-v1.3.76/Nihuawocai-Setup-1.3.76-x64.exe",
+    "filename": "Nihuawocai-Setup-1.3.76-x64.exe",
+    "size": 686306536,
+    "sha256": "dc4d5508a84ebb8aa3b7b5e0a890dcf2dd8ddfb62f73468f295db05131980820"
   }
 }
