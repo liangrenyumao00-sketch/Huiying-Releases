@@ -1,6 +1,17 @@
 {
   "releases": [
     {
+      "version": "1.3.86",
+      "title": "手绘回放、作品管理与聊天预览",
+      "date": "2026-12-15",
+      "highlights": [
+        "「我的画作」可按缩略图查看快照和手绘恢复点。自动保留最近五份，另可永久保留或单独删除。带时间记录的手绘可在空白茶绘原速回放。",
+        "「设置 → 作品与文件 → 存储管理」可清理图库缓存，或按类别确认删除快照、成品、未完成进度和版本。",
+        "图库默认显示综合、动漫的最新普通图片，分类与分级可多选，缩略图更紧凑。",
+        "游戏聊天分开预览收发样式，同步渐变、字号与短签。补充游戏笔压感、色样 HEX、加速回放和作品保存设置。"
+      ]
+    },
+    {
       "version": "1.3.85",
       "title": "增加转绘经验和效果对照",
       "date": "2026-12-14",
@@ -942,10 +953,10 @@
     }
   ],
   "installer": {
-    "version": "1.3.85",
-    "url": "https://github.com/liangrenyumao00-sketch/Huiying-Releases/releases/download/windows-v1.3.85/Nihuawocai-Setup-1.3.85-x64.exe",
-    "filename": "Nihuawocai-Setup-1.3.85-x64.exe",
-    "size": 683934058,
-    "sha256": "6f1e94a1a3f54dc1645c38715860436727667417fb6cd08143b10c566ebff455"
+    "version": "1.3.86",
+    "url": "https://github.com/liangrenyumao00-sketch/Huiying-Releases/releases/download/windows-v1.3.86/Nihuawocai-Setup-1.3.86-x64.exe",
+    "filename": "Nihuawocai-Setup-1.3.86-x64.exe",
+    "size": 684006289,
+    "sha256": "a942c6c7a7d5459d7a3315013127a2f0365b2551623ec2bd533fc7085bf40c3e"
   }
 }
