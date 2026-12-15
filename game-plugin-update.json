@@ -1,11 +1,11 @@
 {
   "plugin": {
-    "version": "1.31.6",
+    "version": "1.32.0",
     "minAppVersion": "1.3.59",
     "filename": "Nihuawocai.NativeDrawing.dll",
-    "size": 14899761,
-    "sha256": "2b58c637819a3d22899e5afacb47e97295cf7c4ebbe2b93e92a73f5be01313ac",
-    "url": "https://github.com/liangrenyumao00-sketch/Huiying-Releases/releases/download/plugin-v1.31.6/Nihuawocai.NativeDrawing.dll",
+    "size": 14948401,
+    "sha256": "d0556f3208e269caa7d7e926b9da943800d3f5e1bcf030d658a516adcff4c257",
+    "url": "https://github.com/liangrenyumao00-sketch/Huiying-Releases/releases/download/plugin-v1.32.0/Nihuawocai.NativeDrawing.dll",
     "dependencies": {
       "ImGui.NET.dll": "a30422fad96234b2b4216f43d02718adf91aaa1601ca252550336508f21631c4",
       "cimgui.dll": "50fc2fc8315d084472c87978d6046783a0a82a874c98608d12a807d440d709da"
