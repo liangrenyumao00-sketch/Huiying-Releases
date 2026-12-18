@@ -1,6 +1,16 @@
 {
   "releases": [
     {
+      "version": "1.4.12",
+      "title": "修复绘影闪退与透明图转绘",
+      "date": "2026-12-18",
+      "fixes": [
+        "修复绘影在确认作画位置后排笔时可能闪退的问题。",
+        "改进透明图片的转绘处理，保留透明背景和镂空。",
+        "改进桌面端作画记录与崩溃诊断。"
+      ]
+    },
+    {
       "version": "1.4.11",
       "title": "Krita Pro 茶绘落笔提速",
       "date": "2026-12-18",
@@ -1185,10 +1195,10 @@
     }
   ],
   "installer": {
-    "version": "1.4.11",
-    "url": "https://github.com/liangrenyumao00-sketch/Huiying-Releases/releases/download/windows-v1.4.11/Nihuawocai-Setup-1.4.11-x64.exe",
-    "filename": "Nihuawocai-Setup-1.4.11-x64.exe",
-    "size": 685257501,
-    "sha256": "16161bd23cb4a1b9cc5b57727aeebc83cacb999e069e370d79c80dee9e8285d6"
+    "version": "1.4.12",
+    "url": "https://github.com/liangrenyumao00-sketch/Huiying-Releases/releases/download/windows-v1.4.12/Nihuawocai-Setup-1.4.12-x64.exe",
+    "filename": "Nihuawocai-Setup-1.4.12-x64.exe",
+    "size": 685313531,
+    "sha256": "c65814540df7277df828f22d8f35a00ee723bcf1dff324f016f03acfd8ca99a5"
   }
 }
